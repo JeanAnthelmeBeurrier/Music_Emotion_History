@@ -1,0 +1,28 @@
+analyses/musical_features/YCAC_all/
+analyses/musical_features/YCAC_all.zip# YCAC raw files (download separately)
+data/raw/YCAC_all/
+data/raw/YCAC_all.zip
+# macOS
+**/.DS_Store
+
+# Jupyter
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Opera construction raw files
+data/construction/opera_arias_construction/# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Opera corpus construction (raw source files)
+data/construction/opera_arias_construction/
+
