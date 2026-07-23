@@ -44,11 +44,11 @@ The construction notebooks in `data/construction/` assume this directory structu
 `Opera_Aria_Corpus_1600_1950_Cues.csv` With Musical Features and Emotional Valence Scores
 
 
-### analyses/
+## analyses/
 
 Contains all notebooks and scripts used to reproduce the analyses.
 
-### figures/
+## figures/
 
 Contains all main and supplementary figures.
 
@@ -65,5 +65,4 @@ Contains all main and supplementary figures.
 **Opera Aria Corpus:** `opera_replication`
 
 4. The notebooks reproduce all figures and statistical analyses reported in the manuscript.
-
 
