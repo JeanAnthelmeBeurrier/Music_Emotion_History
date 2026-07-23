@@ -10,14 +10,23 @@ We first confirmed through sentiment analysis of vocal lyrics that the musical m
 
 ## Repository structure
 
-### data/
+## data/
 
+### Raw YCAC data
 
-The raw YCAC slice files are available from the Yale Classical Archives (YCAC) website and are therefore not redistributed in this repository, as they are very heavy.
+The raw YCAC slice files (`YCAC_all`) are not redistributed in this repository because several files exceed GitHub's file size limit.
 
-Contains raw, constructed and processed datasets.
+They can be downloaded from the Yale Classical Archives (YCAC):
 
-Processed datasets:
+https://ycac.yale.edu/
+
+After downloading, place the folder as:
+
+data/raw/YCAC_all/
+
+The construction notebooks in `data/construction/` assume this directory structure.
+
+### Processed datasets:
 
 **YCAC** 
 
@@ -56,4 +65,5 @@ Contains all main and supplementary figures.
 **Opera Aria Corpus:** `opera_replication`
 
 4. The notebooks reproduce all figures and statistical analyses reported in the manuscript.
+
 
