@@ -2,6 +2,8 @@
 
 The Rise and Fall of Positive Emotion in Western Classical Music (1600–1920)
 
+![Historical trajectory](Figures/main/YCAC_FINAL.png)
+
 ## Summary
 
 This repository contains the data, code and figures used in the study *The Rise and Fall of Positive Emotion in Western Classical Music (1600–1920)*.
