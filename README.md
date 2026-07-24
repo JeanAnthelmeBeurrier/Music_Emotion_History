@@ -66,5 +66,7 @@ Contains all main and supplementary figures.
 
 **Opera Aria Corpus:** `opera_replication`
 
+See the README file in the `opera_replication` folder for detailed instructions.
+
 4. The notebooks reproduce all figures and statistical analyses reported in the manuscript.
 
