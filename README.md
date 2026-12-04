@@ -2,7 +2,7 @@
 
 The Rise and Fall of Positive Emotion in Western Classical Music (1600–1920)
 
-![Historical trajectory](Figures/main/Figure 3.YCAC_FINAL.png)
+![Historical trajectory](Figures/main/Figure%203.YCAC_FINAL.png)
 
 ## Summary
 
